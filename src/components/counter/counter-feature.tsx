@@ -32,6 +32,7 @@ export default function CounterFeature() {
       <div className="hero py-[64px]">
         <div className="hero-content text-center">
           <WalletButton />
+          <p>nhi karna to ma chuda lwde</p>
         </div>
       </div>
     </div>
